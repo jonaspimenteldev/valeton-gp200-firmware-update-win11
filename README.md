@@ -1,7 +1,7 @@
 # Valeton GP-200 — Safe Firmware Updater (Windows 11)
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6.svg?logo=windows)](https://www.microsoft.com/windows)
-[![Download](https://img.shields.io/badge/Download-GitHub%20Releases-2ea44f.svg)](../../releases/latest)
+[![Download](https://img.shields.io/badge/Download-v0.1.0--beta.1%20(.exe)-2ea44f.svg)](https://github.com/jonaspimenteldev/valeton-gp200-firmware-update-win11/releases/download/v0.1.0-beta.1/valeton-gp200-firmware-update-win11.exe)
 [![Status](https://img.shields.io/badge/Status-BETA-amber.svg)](#)
 
 A lightweight, standalone portable desktop firmware updater for the **Valeton GP-200 (Standard / R / X)** and **Valeton GP-200LT**, built to solve the **Windows 11 (`KB5077181`) USB MIDI firmware update freeze/timeout bug** safely and effortlessly.
@@ -12,8 +12,9 @@ A lightweight, standalone portable desktop firmware updater for the **Valeton GP
 
 ## Download
 
-Download the latest portable `.exe` directly from the **[Releases](../../releases/latest)** page:
-- No installation required — just double-click `atualizar-firmware-gp-200.exe` to run.
+- **Direct download (Windows 10/11 portable `.exe`):** [Download `valeton-gp200-firmware-update-win11.exe` (`v0.1.0-beta.1`)](https://github.com/jonaspimenteldev/valeton-gp200-firmware-update-win11/releases/download/v0.1.0-beta.1/valeton-gp200-firmware-update-win11.exe)
+- **All releases:** [GitHub Releases](https://github.com/jonaspimenteldev/valeton-gp200-firmware-update-win11/releases)
+- No installation required — just double-click `valeton-gp200-firmware-update-win11.exe` to run.
 - Windows SmartScreen may show a warning on first launch because the binary is community-published; click **More info → Run anyway** if prompted.
 
 ---
